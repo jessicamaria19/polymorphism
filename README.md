@@ -1,0 +1,2 @@
+# polymorphism
+latihan implementasi polymorphism
